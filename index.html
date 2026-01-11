@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grillhouse & Vedugnspizza - Restaurang Pappa Ninmari</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div data-="logo.png"="logo.png">
+                <h1> Pappa Ninmari</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hem">Hem</a></li>
+                <li><a href="#om-oss">Om Oss</a></li>
+                <li><a href="#meny">Meny</a></li>
+                <li><a href="#boka">Boka Bord</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hem" class="hero">
+        <div class="hero-content">
+            <h2>Välkommen till Pappa Ninmari</h2>
+            <p>Där passion och kärlek möter perfektion på tallriken</p>
+            <a href="#boka" class="btn">Boka Ditt Besök</a>
+        </div>
+    </section>
+
+    <!-- Om Oss -->
+    <section id="om-oss" class="about">
+        <div class="container">
+            <h2>Vår Historia & Passion</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Vi lagar all vår mat med passion och kärlek. Vi älskar helt enkelt det vi gör. Därför är varje rätt vi serverar helt perfekt.</p>
+                    <p>Våra pizzor tillagas i stenugn med björkved vilket sätter en unik ton i smaken samt ger en krispig botten som du sent glömmer.</p>
+                    <p>Här handlar matlagning inte bara om ingredienser – det handlar om tradition, hantverkskänsla och en äkta passion för god mat.</p>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">🍳🍕</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tjänster -->
+    <section class="services">
+        <div class="container">
+            <h2>Vad Vi Erbjuder</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon">🔥</div>
+                    <h3>Grillhouse</h3>
+                    <p>Saftiga köttätter och grillade läckerheter tillagade med expertis</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">🍕</div>
+                    <h3>Vedugnspizza</h3>
+                    <p>Autentiska pizzor med krispig botten och rökig smak från björkved</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">👨‍👩‍👧‍👦</div>
+                    <h3>Familjevänligt</h3>
+                    <p>Perfekt för familjeträffar, middagar med vänner eller romantiska kvällar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bokningsformulär -->
+    <section id="boka" class="booking">
+        <div class="container">
+            <h2>Boka Ditt Bord</h2>
+            <form id="bookingForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Namn *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-post *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Telefon *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Antal Gäster *</label>
+                        <select id="guests" name="guests" required>
+                            <option value="">Välj antal</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 Personer</option>
+                            <option value="3-4">3-4 Personer</option>
+                            <option value="5-6">5-6 Personer</option>
+                            <option value="7-8">7-8 Personer</option>
+                            <option value="10-13">10-13 Personer</option>
+                            <option value="14-17">14-17 Personer</option>
+                            <option value="18-19">18-19 Personer</option>
+                            
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">Datum *</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Tid *</label>
+                        <select id="time" name="time" required>
+                            <option value="">Välj tid</option>
+                            <option value="11:00">11:00</option>
+                            <option value="12:00">12:00</option>
+                            <option value="13:00">13:00</option>
+                            <option value="17:00">17:00</option>
+                            <option value="18:00">18:00</option>
+                            <option value="19:00">19:00</option>
+                            <option value="20:00">20:00</option>
+                            <option value="21:00">21:00</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Meddelande (valfritt)</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Allergier, särskilda önskemål..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Skicka Bokning</button>
+            </form>
+            <div id="confirmationMessage" class="confirmation"></div>
+        </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section id="kontakt" class="contact">
+        <div class="container">
+            <h2>Kontakta Oss</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon"></span>
+                        <div>
+                            <h4>Adress</h4>
+                            <p>641 37 Katrineholm</p>
+                            <p>Vasavägen 55</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon"></span>
+                        <div>
+                            <h4>Telefon</h4>
+                            <p>08-123 45 67</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">✉️</span>
+                        <div>
+                            <h4>E-post</h4>
+                            <p>info@pappaninmari.se</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🕐</span>
+                        <div>
+                            <h4>Öppettider</h4>
+                            <p>Mån Stängt</p>
+                            <p>Fredag: 12.00 - 23.00</p>
+                            <p>Lördag: 12.00 - 23.00</p>
+                            <p>Söndag: 12.00 - 22.00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-placeholder">
+                    <p> Här kommer en karta</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3> Pappa Ninmari</h3>
+                    <p>Grillhouse & Vedugnspizza</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Följ Oss</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘 Facebook</a>
+                        <a href="#" class="social-link">📷 Instagram</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <p>&copy; 2024 Restaurang Pappa Ninmari</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
